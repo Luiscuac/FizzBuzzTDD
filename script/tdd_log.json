@@ -16,9 +16,15 @@
     "testId": 0
   },
   {
-    "commitId": "HEAD",
+    "commitId": "4bce72b0130c85ae71fb8fa947377b1e48fa5105",
     "commitName": "feat:deberia devolver FizzBuzz, test correcto",
     "commitTimestamp": 1787838564856,
     "testId": 0
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "feat:devuelve Fizz correctamente",
+    "commitTimestamp": 1787838674715,
+    "testId": 1
   }
 ]

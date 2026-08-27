@@ -1,10 +1,10 @@
 import FizzBuzz from './FizzBuzz';
 describe ("Fizzbuzz", () => {
-     it("deberia retornar FizzBuzz si el numero es divisible entre 3 y 5", () => {
-        expect(FizzBuzz(15)).toEqual("FizzBuzz");
+   it ("deberia retornar Fizz si el numero es divisible entre 3", () => {
+        expect(FizzBuzz(9)).toEqual("Fizz");
     });
 
-    
+   
 
 
     
