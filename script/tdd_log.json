@@ -22,9 +22,15 @@
     "testId": 0
   },
   {
-    "commitId": "HEAD",
+    "commitId": "f0983a7e33f79ce156e8e3d2adb94f3e8ca2994f",
     "commitName": "feat:devuelve Fizz correctamente",
     "commitTimestamp": 1787838674715,
     "testId": 1
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "feat:devuelve Buzz correctamente",
+    "commitTimestamp": 1787838752549,
+    "testId": 2
   }
 ]

@@ -19,12 +19,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "f0983a7e33f79ce156e8e3d2adb94f3e8ca2994f",
     "author": "Luiscuac",
     "commit": {
       "date": "2026-08-27T13:51:06.000Z",
       "message": "feat:devuelve Fizz correctamente",
-      "url": "https://github.com/UCB-TallerDeDesarrollo/TDDLabBaseProject/commit/HEAD"
+      "url": "https://github.com/UCB-TallerDeDesarrollo/TDDLabBaseProject/commit/f0983a7e33f79ce156e8e3d2adb94f3e8ca2994f"
     },
     "stats": {
       "total": 15,
@@ -33,6 +33,25 @@
       "date": "2026-08-27"
     },
     "coverage": 42.86,
+    "test_count": 1,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Luiscuac",
+    "commit": {
+      "date": "2026-08-27T13:52:24.000Z",
+      "message": "feat:devuelve Buzz correctamente",
+      "url": "https://github.com/UCB-TallerDeDesarrollo/TDDLabBaseProject/commit/HEAD"
+    },
+    "stats": {
+      "total": 6,
+      "additions": 4,
+      "deletions": 2,
+      "date": "2026-08-27"
+    },
+    "coverage": 57.14,
     "test_count": 1,
     "failed_tests": 0,
     "conclusion": "success"
