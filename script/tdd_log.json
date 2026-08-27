@@ -1,0 +1,24 @@
+[
+  {
+    "numPassedTests": 4,
+    "failedTests": 0,
+    "numTotalTests": 4,
+    "timestamp": 1787837545151,
+    "success": true,
+    "testId": 0
+  },
+  {
+    "numPassedTests": 5,
+    "failedTests": 0,
+    "numTotalTests": 5,
+    "timestamp": 1787838282906,
+    "success": true,
+    "testId": 0
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "feat:deberia devolver FizzBuzz, test correcto",
+    "commitTimestamp": 1787838564856,
+    "testId": 0
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "sha": "HEAD",
+    "author": "Luiscuac",
+    "commit": {
+      "date": "2026-08-27T13:49:13.000Z",
+      "message": "feat:deberia devolver FizzBuzz, test correcto",
+      "url": "https://github.com/UCB-TallerDeDesarrollo/TDDLabBaseProject/commit/HEAD"
+    },
+    "stats": {
+      "total": 6368,
+      "additions": 2989,
+      "deletions": 3379,
+      "date": "2026-08-27"
+    },
+    "coverage": 28.57,
+    "test_count": 1,
+    "failed_tests": 0,
+    "conclusion": "success"
+  }
+]
