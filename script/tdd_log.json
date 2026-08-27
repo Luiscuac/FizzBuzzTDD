@@ -34,9 +34,23 @@
     "testId": 2
   },
   {
-    "commitId": "HEAD",
+    "commitId": "b95aa23eed09897fb41eaa93eaa2e4281650025a",
     "commitName": "feat:devuelve el mismo numero si es no divisible entre 3 y 5",
     "commitTimestamp": 1787838876207,
     "testId": 3
+  },
+  {
+    "numPassedTests": 4,
+    "failedTests": 0,
+    "numTotalTests": 4,
+    "timestamp": 1787840427361,
+    "success": true,
+    "testId": 4
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "feat:fizz buzz completo",
+    "commitTimestamp": 1787840472387,
+    "testId": 4
   }
 ]
