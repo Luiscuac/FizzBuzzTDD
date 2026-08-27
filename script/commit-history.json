@@ -38,17 +38,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "e79abbc2d08a67b08ac9dc97ae0f9af8e1bbf400",
     "author": "Luiscuac",
     "commit": {
       "date": "2026-08-27T13:52:24.000Z",
       "message": "feat:devuelve Buzz correctamente",
-      "url": "https://github.com/UCB-TallerDeDesarrollo/TDDLabBaseProject/commit/HEAD"
+      "url": "https://github.com/UCB-TallerDeDesarrollo/TDDLabBaseProject/commit/e79abbc2d08a67b08ac9dc97ae0f9af8e1bbf400"
     },
     "stats": {
       "total": 6,
       "additions": 4,
       "deletions": 2,
+      "date": "2026-08-27"
+    },
+    "coverage": 57.14,
+    "test_count": 1,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Luiscuac",
+    "commit": {
+      "date": "2026-08-27T13:54:28.000Z",
+      "message": "feat:devuelve el mismo numero si es no divisible entre 3 y 5",
+      "url": "https://github.com/UCB-TallerDeDesarrollo/TDDLabBaseProject/commit/HEAD"
+    },
+    "stats": {
+      "total": 6,
+      "additions": 2,
+      "deletions": 4,
       "date": "2026-08-27"
     },
     "coverage": 57.14,

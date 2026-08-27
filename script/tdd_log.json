@@ -28,9 +28,15 @@
     "testId": 1
   },
   {
-    "commitId": "HEAD",
+    "commitId": "e79abbc2d08a67b08ac9dc97ae0f9af8e1bbf400",
     "commitName": "feat:devuelve Buzz correctamente",
     "commitTimestamp": 1787838752549,
     "testId": 2
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "feat:devuelve el mismo numero si es no divisible entre 3 y 5",
+    "commitTimestamp": 1787838876207,
+    "testId": 3
   }
 ]
